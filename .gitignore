@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+products.json
+orders.json
+callbacks.json
+*.tmp
